@@ -7,3 +7,5 @@
 
 1. J'ai créer un objet de type PSCustomObject qui s'appelle $info et qui regroupe pleine de variable qui contient les informations du système
 ![Capture d'écran 2025-04-27 224125](https://github.com/user-attachments/assets/f699af48-4016-424c-afae-7bfa89f9fb61)
+2. Après ceci, j'ai créer le code pour exporté les fichiers en JSON, YAML et XML 
+![Capture d'écran 2025-04-27 224802](https://github.com/user-attachments/assets/da723d9e-69fd-4382-8c95-5e6cf874ac51)
