@@ -8,4 +8,11 @@
 
 ### Installation de la commande sudo
 1. aller sur l'administrateur avec la commande su - 
-2. 
+2. installer la commande sudo avec apt install sudo
+3. Ajouter au groupe sudo avec la commande usermod -aG sudo debian (debian = nom d'utilisateur)
+4. après cela, il faut redémarré debian 12
+
+### Installation mises à jour
+1. faire la commande sudo apt update pour installer les nouveaux mises à jour disponible
+2. après ceci faire la commande sudo apt upgrade -y pour installer les mises à jour de tout les logiciels installés vers leur dernière version disponible et le -y c'est pour dire oui automatiquement 
+ 
