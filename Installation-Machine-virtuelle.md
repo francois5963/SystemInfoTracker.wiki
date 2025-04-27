@@ -6,3 +6,6 @@
 
 ## Installation Debian 12
 
+1. Installation de la commande sudo
+ 1. aller sur l'administrateur avec la commande su - 
+ 2. 
