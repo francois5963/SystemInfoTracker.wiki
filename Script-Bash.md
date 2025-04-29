@@ -6,4 +6,10 @@
 
 2. J'ai créer un fichier qui s'appelle projet.sh avec la commande nano projet.sh
 
-![Capture d'écran 2025-04-29 220202](https://github.com/user-attachments/assets/66801eaf-4807-4502-a271-efb3353e59c5)
+![Capture d'écran 2025-04-29 220430](https://github.com/user-attachments/assets/329746d0-8909-4670-9d67-049eeee6191b)
+
+# Création du script
+
+1. Création script pour affiché le nom, l'adresse IP, l'adresse MAC, Mémoire RAM, espace disque, date, heure du système, information et version du système d'exploitation
+
+2. 
