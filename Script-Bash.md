@@ -15,5 +15,11 @@
 2. je crée des variable et je stock les informations de la machine
 
 ![Capture d'écran 2025-04-29 221123](https://github.com/user-attachments/assets/7a8c235a-fabf-46f3-b0aa-fa23ad3f41bd)
+
+3. J'affiche les informations qui est stock dans les variables
+
 ![Capture d'écran 2025-04-29 221413](https://github.com/user-attachments/assets/5bfe14aa-6eeb-4d73-9e54-f6c12bd46641)
-3. 
+
+4. Ensuit je créer le script qui permet de créer les fichiers JSON, YALM et XML
+
+![Capture d'écran 2025-04-29 221856](https://github.com/user-attachments/assets/5fb973eb-7061-4f86-b3e5-4f1d641de41a)
