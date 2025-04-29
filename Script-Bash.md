@@ -23,3 +23,7 @@
 4. Ensuit je créer le script qui permet de créer les fichiers JSON, YALM et XML
 
 ![Capture d'écran 2025-04-29 221856](https://github.com/user-attachments/assets/5fb973eb-7061-4f86-b3e5-4f1d641de41a)
+
+5. Et pour finir, il y a message qui s'afficher pour la confirmation de la création des fichiers
+
+![Capture d'écran 2025-04-29 222005](https://github.com/user-attachments/assets/233ddad0-3560-46a5-a73e-c9c228488a26)
