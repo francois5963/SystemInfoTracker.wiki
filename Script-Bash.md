@@ -12,4 +12,6 @@
 
 1. Création script pour affiché le nom, l'adresse IP, l'adresse MAC, Mémoire RAM, espace disque, date, heure du système, information et version du système d'exploitation
 
-2. 
+2. je crée des variable et je stock les informations de la machine
+
+![Capture d'écran 2025-04-29 221123](https://github.com/user-attachments/assets/7a8c235a-fabf-46f3-b0aa-fa23ad3f41bd)
