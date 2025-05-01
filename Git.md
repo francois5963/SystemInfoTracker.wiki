@@ -6,13 +6,13 @@
 
 ![Capture d'écran 2025-05-01 181254](https://github.com/user-attachments/assets/ea77cd55-b71e-4693-bf20-e78f891870e6)
 
-3. après il faut  ajouter tout les fichiers à Git
+3. après il faut ajouter tout les fichiers à Git
 
-![Capture d'écran 2025-05-01 173628](https://github.com/user-attachments/assets/3ce642b9-da26-420f-8e4f-0b158ee8917f)
+![Capture d'écran 2025-05-01 181353](https://github.com/user-attachments/assets/f181f550-67f0-4d5e-b8f3-1a1abeef7517)
 
 4. il faut sauvegarder les fichiers
 
-![Capture d'écran 2025-05-01 174023](https://github.com/user-attachments/assets/6282a154-22ac-4031-8d71-59465f97a928)
+![Capture d'écran 2025-05-01 181438](https://github.com/user-attachments/assets/3c824bd3-889e-4ef4-9c39-f4a9dfe068f3)
 
 5. Et il faut envoyer les sauvegardes vers le dépôt distant
 
