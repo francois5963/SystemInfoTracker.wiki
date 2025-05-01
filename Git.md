@@ -22,4 +22,6 @@
 
 ![Capture d'écran 2025-05-01 181040](https://github.com/user-attachments/assets/3978631c-e81a-408d-b262-238a6fbf8609)
 
-7. 
+7. Et pour finir, il faut envoyer les commit vers le dépôt distant
+
+![Capture d'écran 2025-05-01 181726](https://github.com/user-attachments/assets/af5ae25c-14fa-477c-b6c3-5afbe7d96004)
