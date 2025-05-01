@@ -21,6 +21,5 @@
 6. Il faut gérer les branche principaux
 
 ![Capture d'écran 2025-05-01 181040](https://github.com/user-attachments/assets/3978631c-e81a-408d-b262-238a6fbf8609)
-principaux
 
 7. 
