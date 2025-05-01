@@ -4,7 +4,7 @@
 
 2. Il faut rentré dans le dossier
 
-![Capture d'écran 2025-05-01 173046](https://github.com/user-attachments/assets/e84353cf-b01f-46ce-82f9-d271d0f363f1)
+![Capture d'écran 2025-05-01 181254](https://github.com/user-attachments/assets/ea77cd55-b71e-4693-bf20-e78f891870e6)
 
 3. après il faut  ajouter tout les fichiers à Git
 
@@ -17,3 +17,10 @@
 5. Et il faut envoyer les sauvegardes vers le dépôt distant
 
 ![Capture d'écran 2025-05-01 175320](https://github.com/user-attachments/assets/57af442d-9755-436b-bba2-dbf6422fe74b)
+
+6. Il faut gérer les branche principaux
+
+![Capture d'écran 2025-05-01 181040](https://github.com/user-attachments/assets/3978631c-e81a-408d-b262-238a6fbf8609)
+principaux
+
+7. 
